@@ -22,8 +22,8 @@ minimax-m3,open,spread,open-weight,MoE (large),,,0.39999999999999997,0.296888888
 minimax-m2.5,open,spread,open-weight,MoE,,,0.39999999999999997,0.39999999999999997,0.39999999999999997,1,median OpenRouter provider,https://openrouter.ai/api/v1/models/{id}/endpoints
 muse-glimmer-30b,open,price-only,Meta,open,0.3,1.2,0.39999999999999997,0.39999999999999997,0.5972222222222222,3,OpenRouter list price,https://openrouter.ai/api/v1/models
 qwen3.8-27b,open,price-only,Qwen,open,0.06,1.96,0.2711111111111111,0.18555555555555558,1.0455555555555556,24,OpenRouter list price,https://openrouter.ai/api/v1/models
+gpt-oss-120b,open,spread,open-weight,MoE 117B (5.1B active),,,0.18777777777777777,0.043333333333333335,0.39444444444444443,19,median OpenRouter provider,https://openrouter.ai/api/v1/models/{id}/endpoints
 qwen3.8-flash-next,open,price-only,Qwen,open,0.15,0.47,0.18555555555555556,0.18555555555555556,0.18555555555555556,2,OpenRouter list price,https://openrouter.ai/api/v1/models
 deepseek-v4.1-flash,open,price-only,DeepSeek,open,0.13,0.59,0.1811111111111111,0.060000000000000005,0.7822222222222222,30,OpenRouter list price,https://openrouter.ai/api/v1/models
-claude-haiku-5.5,closed,price-only,Anthropic,small,0.1,0.5,0.14444444444444446,0.14444444444444446,0.14444444444444446,5,OpenRouter list price,https://openrouter.ai/api/v1/models
 gpt-6-luna,closed,price-only,OpenAI,small,0.1,0.5,0.14444444444444446,0.07222222222222223,0.2888888888888889,6,OpenRouter list price,https://openrouter.ai/api/v1/models
-gpt-oss-120b,open,spread,open-weight,MoE 117B (5.1B active),,,0.12000000000000001,0.043333333333333335,0.39444444444444443,19,median OpenRouter provider,https://openrouter.ai/api/v1/models/{id}/endpoints
+claude-haiku-5.5,closed,price-only,Anthropic,small,0.1,0.5,0.14444444444444446,0.14444444444444446,0.14444444444444446,5,OpenRouter list price,https://openrouter.ai/api/v1/models
