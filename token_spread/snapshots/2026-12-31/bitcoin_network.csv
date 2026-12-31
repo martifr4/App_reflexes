@@ -1,0 +1,2 @@
+btc_price_usd,difficulty,network_hashrate_ehs,block_subsidy_btc,fees_per_block_btc,fee_window_blocks,tip_height,source_url,retrieved_date,estimate,notes
+51084.0,126670117964737.3,958.1462363357092,3.125,0.015998568125,144,982475,https://mempool.space/mining,2026-12-31,False,"mempool.space API: price, current difficulty, average reward over blocks 982332-982475"
